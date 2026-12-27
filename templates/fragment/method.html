@@ -1,0 +1,30 @@
+<div class="sv-page">
+  <section class="sv-hero">
+    <div>
+      <p class="sv-eyebrow">The map</p>
+      <h2>Logistic map</h2>
+      <p class="sv-lead">The map \( x_{n+1}=r x_n(1-x_n) \) keeps states in [0, 1] for r between 0 and 4.</p>
+    </div>
+  </section>
+  <div class="sv-card">
+    <h3>Regimes</h3>
+    <p>A fixed point exists for every r; it is stable below r = 3. A period-2 cycle appears near r = 3. Chaos appears near r = 4.</p>
+  </div>
+  <div class="sv-equation">\[ \lambda = \langle \ln|r(1-2x_n)| \rangle \]</div>
+  <div class="sv-card">
+    <h3>Lyapunov sign</h3>
+    <p>Negative lambda means orbits settle; positive lambda means chaos.</p>
+  </div>
+  <div class="sv-card">
+    <h3>Recovering r</h3>
+    <p>Observations carry Gaussian noise. Because the model is linear in r, one-step least squares gives r. Large noise biases the estimate.</p>
+  </div>
+  <div class="sv-table">
+    <p><b>True r</b>: sets the orbit used for recovery.</p>
+    <p><b>Noise sd</b>: observation noise size.</p>
+    <p><b>Observations</b>: series length, split 70/30.</p>
+    <p><b>d0</b>: initial separation of two orbits.</p>
+    <p><b>r</b> (forecast): the growth parameter for the pair.</p>
+    <p><b>r min, r max</b>: range for the bifurcation and Lyapunov tabs.</p>
+  </div>
+</div>
